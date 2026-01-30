@@ -23,6 +23,7 @@ public class WordFrequencyLabStarter {
         for (Map.Entry<String, Integer> entry : map.entrySet()){
             System.out.println(entry.getKey() + " : " + entry.getValue());
         }
+        System.out.println("\n\n");
     }
 
     // Function to answer questions about the map
@@ -82,6 +83,7 @@ public class WordFrequencyLabStarter {
         } else {
             System.out.println("The map is not empty.");
         }
+        System.out.println("\n\n");
     }
 
     public static void main(String[] args) {
